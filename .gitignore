@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Conda / env
+.env
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (raw files – optional)
+data/raw/*.xlsx
